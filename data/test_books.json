@@ -1,0 +1,13 @@
+[ {
+    "bookId": "cc4f6cd8-0251-4728-b133-da7ace420262",
+    "authorId": "e0d91f68-a183-477d-8aa4-1f44ccc78a705",
+    "publisherId": "2f7b19e9-b268-4440-a15b-bed8177ed6075",
+    "title": "The Great Gatsbyy",
+    "publicationDate": "1925-04-10",
+    "isbn": "9780743273565",
+    "pages": 180,
+    "genre": "adventure",
+    "description": "Set in the 1920s, this classic novel explores themes of wealth, love, and the American Dream.",
+    "price": 15.99,
+    "quantity": 5
+  }]

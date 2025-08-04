@@ -1,0 +1,28 @@
+[
+  {
+    "bookId": "78ed94d0-005b-496c-a923-32cf36e1f1a2",
+    "authorId": "test-author",
+    "publisherId": "test-publisher",
+    "title": "New Test Book",
+    "publicationDate": "2025-03-21",
+    "isbn": "0987654321",
+    "pages": 150,
+    "genre": "Fiction",
+    "description": "A test book for creation",
+    "price": 12.99,
+    "quantity": 5
+  },
+  {
+    "bookId": "bb890f7b-a367-4e61-ae32-7e7c65044529",
+    "authorId": "test-author",
+    "publisherId": "test-publisher",
+    "title": "New Test Book",
+    "publicationDate": "2025-03-21",
+    "isbn": "0987654321",
+    "pages": 150,
+    "genre": "Fiction",
+    "description": "A test book for creation",
+    "price": 12.99,
+    "quantity": 5
+  }
+]
